@@ -1,0 +1,173 @@
+table,rule,row_key,action
+machines,duplicate_row,SN102064,keep one row
+machines,duplicate_row,SN102821,keep one row
+machines,duplicate_row,SN100780,keep one row
+machines,duplicate_row,SN102742,keep one row
+machines,duplicate_row,SN104976,keep one row
+machines,duplicate_row,SN100631,keep one row
+machines,duplicate_row,SN104067,keep one row
+machines,duplicate_row,SN103921,keep one row
+machines,duplicate_row,SN102590,keep one row
+machines,duplicate_row,SN102960,keep one row
+machines,install_before_production,SN100062,"exclude machine, ask installation team"
+machines,install_before_production,SN100237,"exclude machine, ask installation team"
+machines,install_before_production,SN101458,"exclude machine, ask installation team"
+machines,install_before_production,SN101594,"exclude machine, ask installation team"
+machines,install_before_production,SN104234,"exclude machine, ask installation team"
+machines,install_before_production,SN104677,"exclude machine, ask installation team"
+machines,install_before_production,SN104810,"exclude machine, ask installation team"
+machines,install_before_production,SN104985,"exclude machine, ask installation team"
+production_tests,duplicate_row,SN101388,keep one row
+production_tests,duplicate_row,SN104139,keep one row
+production_tests,duplicate_row,SN101239,keep one row
+production_tests,duplicate_row,SN103938,keep one row
+production_tests,duplicate_row,SN104750,keep one row
+production_tests,duplicate_row,SN103933,keep one row
+production_tests,duplicate_row,SN101706,keep one row
+production_tests,duplicate_row,SN104567,keep one row
+production_tests,duplicate_row,SN100184,keep one row
+production_tests,duplicate_row,SN102049,keep one row
+production_tests,duplicate_row,SN103313,keep one row
+production_tests,duplicate_row,SN103892,keep one row
+production_tests,duplicate_row,SN102789,keep one row
+production_tests,duplicate_row,SN102678,keep one row
+production_tests,duplicate_row,SN103110,keep one row
+production_tests,missing_pressure,SN100847,"keep machine, pressure unknown"
+production_tests,missing_pressure,SN100936,"keep machine, pressure unknown"
+production_tests,missing_pressure,SN101510,"keep machine, pressure unknown"
+production_tests,missing_pressure,SN102094,"keep machine, pressure unknown"
+production_tests,missing_pressure,SN102310,"keep machine, pressure unknown"
+production_tests,missing_pressure,SN103597,"keep machine, pressure unknown"
+production_tests,missing_pressure,SN104050,"keep machine, pressure unknown"
+production_tests,missing_pressure,SN104311,"keep machine, pressure unknown"
+production_tests,missing_pressure,SN104610,"keep machine, pressure unknown"
+production_tests,missing_pressure,SN104722,"keep machine, pressure unknown"
+production_tests,missing_pressure,SN104737,"keep machine, pressure unknown"
+production_tests,missing_pressure,SN104857,"keep machine, pressure unknown"
+production_tests,implausible_pressure,SN100627,"keep machine, pressure set to unknown"
+production_tests,implausible_pressure,SN101284,"keep machine, pressure set to unknown"
+production_tests,implausible_pressure,SN101637,"keep machine, pressure set to unknown"
+production_tests,implausible_pressure,SN103147,"keep machine, pressure set to unknown"
+production_tests,implausible_pressure,SN103276,"keep machine, pressure set to unknown"
+production_tests,implausible_pressure,SN103446,"keep machine, pressure set to unknown"
+service_tickets,duplicate_row,T12423,keep one row
+service_tickets,duplicate_row,T12031,keep one row
+service_tickets,duplicate_row,T12853,keep one row
+service_tickets,duplicate_row,T13101,keep one row
+service_tickets,duplicate_row,T10219,keep one row
+service_tickets,duplicate_row,T13088,keep one row
+service_tickets,duplicate_row,T13061,keep one row
+service_tickets,duplicate_row,T10662,keep one row
+service_tickets,duplicate_row,T10042,keep one row
+service_tickets,duplicate_row,T12957,keep one row
+service_tickets,duplicate_row,T11281,keep one row
+service_tickets,duplicate_row,T10117,keep one row
+service_tickets,duplicate_row,T10675,keep one row
+service_tickets,duplicate_row,T12812,keep one row
+service_tickets,duplicate_row,T12276,keep one row
+service_tickets,duplicate_row,T12655,keep one row
+service_tickets,duplicate_row,T12012,keep one row
+service_tickets,duplicate_row,T10006,keep one row
+service_tickets,duplicate_row,T11032,keep one row
+service_tickets,duplicate_row,T11495,keep one row
+service_tickets,duplicate_row,T10821,keep one row
+service_tickets,duplicate_row,T10631,keep one row
+service_tickets,duplicate_row,T11270,keep one row
+service_tickets,duplicate_row,T12452,keep one row
+service_tickets,duplicate_row,T10378,keep one row
+service_tickets,missing_serial,T10098,"reject ticket, ask service team"
+service_tickets,missing_serial,T10173,"reject ticket, ask service team"
+service_tickets,missing_serial,T10307,"reject ticket, ask service team"
+service_tickets,missing_serial,T10308,"reject ticket, ask service team"
+service_tickets,missing_serial,T10341,"reject ticket, ask service team"
+service_tickets,missing_serial,T10423,"reject ticket, ask service team"
+service_tickets,missing_serial,T10450,"reject ticket, ask service team"
+service_tickets,missing_serial,T10838,"reject ticket, ask service team"
+service_tickets,missing_serial,T10892,"reject ticket, ask service team"
+service_tickets,missing_serial,T10996,"reject ticket, ask service team"
+service_tickets,missing_serial,T11002,"reject ticket, ask service team"
+service_tickets,missing_serial,T11005,"reject ticket, ask service team"
+service_tickets,missing_serial,T11054,"reject ticket, ask service team"
+service_tickets,missing_serial,T11106,"reject ticket, ask service team"
+service_tickets,missing_serial,T11109,"reject ticket, ask service team"
+service_tickets,missing_serial,T11155,"reject ticket, ask service team"
+service_tickets,missing_serial,T11343,"reject ticket, ask service team"
+service_tickets,missing_serial,T11351,"reject ticket, ask service team"
+service_tickets,missing_serial,T11450,"reject ticket, ask service team"
+service_tickets,missing_serial,T11510,"reject ticket, ask service team"
+service_tickets,missing_serial,T11702,"reject ticket, ask service team"
+service_tickets,missing_serial,T11821,"reject ticket, ask service team"
+service_tickets,missing_serial,T11836,"reject ticket, ask service team"
+service_tickets,missing_serial,T12096,"reject ticket, ask service team"
+service_tickets,missing_serial,T12143,"reject ticket, ask service team"
+service_tickets,missing_serial,T12153,"reject ticket, ask service team"
+service_tickets,missing_serial,T12159,"reject ticket, ask service team"
+service_tickets,missing_serial,T12189,"reject ticket, ask service team"
+service_tickets,missing_serial,T12203,"reject ticket, ask service team"
+service_tickets,missing_serial,T12236,"reject ticket, ask service team"
+service_tickets,missing_serial,T12258,"reject ticket, ask service team"
+service_tickets,missing_serial,T12298,"reject ticket, ask service team"
+service_tickets,missing_serial,T12514,"reject ticket, ask service team"
+service_tickets,missing_serial,T12548,"reject ticket, ask service team"
+service_tickets,missing_serial,T12573,"reject ticket, ask service team"
+service_tickets,missing_serial,T12738,"reject ticket, ask service team"
+service_tickets,missing_serial,T12750,"reject ticket, ask service team"
+service_tickets,missing_serial,T12877,"reject ticket, ask service team"
+service_tickets,missing_serial,T12886,"reject ticket, ask service team"
+service_tickets,missing_serial,T13086,"reject ticket, ask service team"
+service_tickets,unknown_serial,T10081,"reject ticket, check serial for typing error"
+service_tickets,unknown_serial,T10152,"reject ticket, check serial for typing error"
+service_tickets,unknown_serial,T10168,"reject ticket, check serial for typing error"
+service_tickets,unknown_serial,T10292,"reject ticket, check serial for typing error"
+service_tickets,unknown_serial,T10561,"reject ticket, check serial for typing error"
+service_tickets,unknown_serial,T10587,"reject ticket, check serial for typing error"
+service_tickets,unknown_serial,T10678,"reject ticket, check serial for typing error"
+service_tickets,unknown_serial,T11846,"reject ticket, check serial for typing error"
+service_tickets,unknown_serial,T12067,"reject ticket, check serial for typing error"
+service_tickets,unknown_serial,T12506,"reject ticket, check serial for typing error"
+service_tickets,impossible_date,T10296,"reject ticket, ask service team"
+service_tickets,impossible_date,T11646,"reject ticket, ask service team"
+service_tickets,impossible_date,T11703,"reject ticket, ask service team"
+service_tickets,impossible_date,T12183,"reject ticket, ask service team"
+service_tickets,impossible_date,T12324,"reject ticket, ask service team"
+service_tickets,date_in_future,T10443,"reject ticket, ask service team"
+service_tickets,date_in_future,T10770,"reject ticket, ask service team"
+service_tickets,date_in_future,T12034,"reject ticket, ask service team"
+service_tickets,date_in_future,T12090,"reject ticket, ask service team"
+service_tickets,date_in_future,T12454,"reject ticket, ask service team"
+service_tickets,date_in_future,T12611,"reject ticket, ask service team"
+service_tickets,ticket_before_install,T10128,"reject ticket, check date and serial"
+service_tickets,ticket_before_install,T10251,"reject ticket, check date and serial"
+service_tickets,ticket_before_install,T10339,"reject ticket, check date and serial"
+service_tickets,ticket_before_install,T10633,"reject ticket, check date and serial"
+service_tickets,ticket_before_install,T10751,"reject ticket, check date and serial"
+service_tickets,ticket_before_install,T10954,"reject ticket, check date and serial"
+service_tickets,ticket_before_install,T10984,"reject ticket, check date and serial"
+service_tickets,ticket_before_install,T11334,"reject ticket, check date and serial"
+service_tickets,ticket_before_install,T12005,"reject ticket, check date and serial"
+service_tickets,ticket_before_install,T12619,"reject ticket, check date and serial"
+telemetry,duplicate_row,SN103399|2025-10-30,keep one row
+telemetry,duplicate_row,SN104916|2025-11-29,keep one row
+telemetry,duplicate_row,SN103209|2025-08-17,keep one row
+telemetry,duplicate_row,SN101527|2025-10-03,keep one row
+telemetry,duplicate_row,SN104819|2025-07-19,keep one row
+telemetry,duplicate_row,SN103024|2025-11-29,keep one row
+telemetry,duplicate_row,SN102936|2025-07-05,keep one row
+telemetry,duplicate_row,SN100605|2025-10-04,keep one row
+telemetry,duplicate_row,SN102316|2025-08-12,keep one row
+telemetry,duplicate_row,SN100768|2025-10-15,keep one row
+telemetry,duplicate_row,SN104724|2025-09-05,keep one row
+telemetry,duplicate_row,SN102731|2025-12-08,keep one row
+telemetry,duplicate_row,SN104626|2025-09-25,keep one row
+telemetry,duplicate_row,SN101358|2025-11-28,keep one row
+telemetry,duplicate_row,SN104973|2025-10-10,keep one row
+telemetry,duplicate_row,SN102293|2025-11-18,keep one row
+telemetry,duplicate_row,SN103855|2025-07-11,keep one row
+telemetry,duplicate_row,SN104202|2025-10-19,keep one row
+telemetry,duplicate_row,SN101496|2025-08-11,keep one row
+telemetry,duplicate_row,SN104392|2025-08-30,keep one row
+telemetry,negative_cups,SN103024|2025-07-18,set cups to unknown
+telemetry,negative_cups,SN103158|2025-09-30,set cups to unknown
+telemetry,negative_cups,SN102651|2025-12-26,set cups to unknown
+telemetry,negative_cups,SN102938|2025-12-07,set cups to unknown
+telemetry,negative_cups,SN103690|2025-07-09,set cups to unknown

@@ -1,0 +1,77 @@
+ticket_id,serial,component,repair_cost_eur,warranty_flag,reject_reason
+T10081,XX000002,Milk system,231.12,1,unknown_serial
+T10098,,Brew unit,282.95,1,missing_serial
+T10128,SN103503,Milk system,240.68,1,ticket_before_install
+T10152,XX000000,Grinder,190.56,1,unknown_serial
+T10168,XX000004,Grinder,283.0,1,unknown_serial
+T10173,,Milk system,148.9,1,missing_serial
+T10251,SN101800,Electronics,392.41,1,ticket_before_install
+T10292,XX000005,Boiler,405.84,1,unknown_serial
+T10296,SN101344,Milk system,208.29,1,impossible_date
+T10307,,Boiler,469.42,1,missing_serial
+T10308,,Boiler,412.92,1,missing_serial
+T10339,SN102209,Boiler,438.94,1,ticket_before_install
+T10341,,Brew unit,213.89,1,missing_serial
+T10423,,Brew unit,360.41,1,missing_serial
+T10443,SN101894,Grinder,317.36,1,date_in_future
+T10450,,Boiler,442.24,1,missing_serial
+T10561,XX000008,Pump,472.4,1,unknown_serial
+T10587,XX000007,Grinder,149.15,1,unknown_serial
+T10633,SN104337,Brew unit,249.49,1,ticket_before_install
+T10641,SN104234,Milk system,210.46,1,machine_has_invalid_install_date
+T10646,SN100237,Brew unit,248.53,1,machine_has_invalid_install_date
+T10678,XX000001,Milk system,186.33,1,unknown_serial
+T10751,SN103017,Grinder,272.46,1,ticket_before_install
+T10770,SN103842,Grinder,292.63,1,date_in_future
+T10838,,Brew unit,236.8,1,missing_serial
+T10892,,Boiler,468.35,1,missing_serial
+T10954,SN104188,Milk system,177.06,1,ticket_before_install
+T10984,SN100882,Milk system,200.89,1,ticket_before_install
+T10996,,Milk system,207.38,1,missing_serial
+T11002,,Milk system,115.78,1,missing_serial
+T11005,,Grinder,335.79,1,missing_serial
+T11054,,Milk system,144.53,1,missing_serial
+T11106,,Grinder,368.0,1,missing_serial
+T11109,,Grinder,229.91,1,missing_serial
+T11155,,Brew unit,317.1,1,missing_serial
+T11334,SN100401,Grinder,261.53,1,ticket_before_install
+T11343,,Pump,441.91,1,missing_serial
+T11351,,Milk system,233.8,1,missing_serial
+T11388,SN101458,Milk system,163.17,1,machine_has_invalid_install_date
+T11450,,Grinder,323.19,1,missing_serial
+T11510,,Grinder,312.31,1,missing_serial
+T11646,SN103109,Pump,426.04,1,impossible_date
+T11702,,Boiler,362.55,1,missing_serial
+T11703,SN104553,Milk system,192.58,1,impossible_date
+T11821,,Milk system,172.83,1,missing_serial
+T11836,,Milk system,209.81,1,missing_serial
+T11846,XX000003,Electronics,535.81,1,unknown_serial
+T12005,SN104268,Electronics,602.36,0,ticket_before_install
+T12034,SN100250,Boiler,540.47,1,date_in_future
+T12067,XX000009,Pump,343.29,1,unknown_serial
+T12090,SN100568,Electronics,369.33,1,date_in_future
+T12096,,Pump,369.74,1,missing_serial
+T12141,SN104985,Pump,330.74,1,machine_has_invalid_install_date
+T12143,,Pump,430.01,1,missing_serial
+T12153,,Boiler,558.04,1,missing_serial
+T12159,,Grinder,356.34,0,missing_serial
+T12183,SN104892,Pump,186.98,1,impossible_date
+T12189,,Pump,262.43,1,missing_serial
+T12203,,Pump,399.74,1,missing_serial
+T12236,,Electronics,427.02,1,missing_serial
+T12258,,Brew unit,278.48,1,missing_serial
+T12298,,Grinder,312.08,0,missing_serial
+T12324,SN102336,Boiler,635.04,1,impossible_date
+T12454,SN103081,Pump,423.13,1,date_in_future
+T12506,XX000006,Milk system,173.91,1,unknown_serial
+T12514,,Milk system,161.54,1,missing_serial
+T12548,,Grinder,241.47,1,missing_serial
+T12573,,Milk system,151.44,0,missing_serial
+T12611,SN103133,Electronics,398.06,0,date_in_future
+T12619,SN102317,Milk system,196.71,1,ticket_before_install
+T12724,SN100237,Brew unit,280.06,1,machine_has_invalid_install_date
+T12738,,Pump,381.87,1,missing_serial
+T12750,,Brew unit,313.02,1,missing_serial
+T12877,,Boiler,372.61,1,missing_serial
+T12886,,Brew unit,310.08,1,missing_serial
+T13086,,Brew unit,204.5,1,missing_serial
